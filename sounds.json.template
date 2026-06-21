@@ -1,0 +1,16 @@
+{
+    "music.menu": {
+	"category": "music",
+    	"sounds": [
+		{"name": "music/menu/TITLENAME", "stream": true, "weight": 2}
+	]
+    },
+    
+    "music.game": {
+	    "category": "music",
+	    "sounds": [
+		{ "name": "music/game/FILENAME", "stream": true, "weight": 2 }
+	]
+    }
+}
+

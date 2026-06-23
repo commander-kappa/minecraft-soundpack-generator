@@ -8,6 +8,5 @@ do
 done
 mkdir -p $1/assets/minecraft/sounds/music/menu
 
-
-cp ./pack.mcmeta.template $1/pack.mcmeta
-cp ./pack.png.template $1/pack.png
+cp ./template/pack.mcmeta $1/pack.mcmeta
+cp ./template/pack.png $1/pack.png

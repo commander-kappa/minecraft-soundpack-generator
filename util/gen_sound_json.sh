@@ -19,7 +19,7 @@ do
   ogg_files=$(ls $1/assets/minecraft/sounds/music/$dir | grep -E ".+\.ogg$")
   while read ogg_file
   do
-    if [[ -z $ogg_file ]] continue; fi;
+    if [[ -z $ogg_file ]]; then continue; fi;
 #    if [[ -z $ogg_file ]]; then #echo "CONTINUE";
 #    continue; fi;
 #  echo ">$ogg_file"
